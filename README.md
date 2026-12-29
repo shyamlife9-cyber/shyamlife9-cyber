@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Shyam Kumar Rai 👋
 
-<!--
-**shyamlife9-cyber/shyamlife9-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical engineer in Lucknow, India, with 10+ years in
+pumping stations, lift irrigation and thermal power.
+I'm learning to code by building tools for field engineers.
 
-Here are some ideas to get you started:
+### 🔧 Project
+**[Lift Canal Toolkit](https://github.com/shyamlife9-cyber/lift-canal)**:
+a free Hindi web app for pump, electrical and canal calculations.
+[Open the app](https://shyamlife9-cyber.github.io/lift-canal/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Learning
+Python, JavaScript and Git
